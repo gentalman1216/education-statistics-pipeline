@@ -80,7 +80,8 @@ def main():
     banner("[3/5] 物化视图：国家-年度-指标均值（2024 小学入学率 Top10）")
     res = client.query(
         "SELECT country_code, indicator_code, year, round(value_sum / record_count, 2) AS avg_value "
-        "FROM education.education_stat_country_year_mv "
+        # FINAL：SummingMergeTree 的未合并分片需先归并，否则同一主键会返回多行
+        "FROM education.education_stat_country_year_mv FINAL "
         "WHERE year = 2024 AND indicator_code = 'SE.PRM.ENRR' "
         "ORDER BY avg_value DESC LIMIT 10"
     ).result_rows

@@ -1,8 +1,14 @@
+# 采集与存储主链路
 requests>=2.31.0
 pandas>=2.0.0
+numpy>=1.26.0
 kafka-python>=2.0.2
 clickhouse-connect>=0.7.0
+chdb>=4.0.0
 pyhive[hive]>=0.7.0
 thrift>=0.16.0
-pyecharts>=2.0.0
 duckdb>=0.10.0
+
+# 分析与可视化
+matplotlib>=3.8.0
+pyecharts>=2.0.0
