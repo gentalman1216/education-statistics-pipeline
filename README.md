@@ -1,5 +1,7 @@
 # 第35题：教育统计指标采集存储与教育发展分析系统
 
+[![ci](https://github.com/gentalman1216/education-statistics-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gentalman1216/education-statistics-pipeline/actions/workflows/ci.yml)
+
 《数据采集与数据存储综合设计》课程设计 —— 数据与数据工程专业适配版（单机可运行）。
 
 ## 一、四大模块与实现方法
