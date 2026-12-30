@@ -1,0 +1,25 @@
+[project]
+name = "education-statistics-pipeline"
+version = "1.0.0"
+description = "第35题：教育统计指标采集存储与教育发展分析系统（王晓 · 采集组）"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "integration: 需要本机嵌入式 ClickHouse（chdb）引擎的集成测试（耗时数秒）",
+]
+
+[tool.coverage.run]
+source = ["collector", "streaming", "storage", "scripts", "analysis"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = ["data", "output"]
+
+[tool.ruff.lint]
+# 与现有代码风格对齐：只启用会真实暴露错误的规则，不强制重排既有 import 顺序
+select = ["E", "F", "W"]
+ignore = ["E501", "E402"]

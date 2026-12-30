@@ -1,0 +1,5 @@
+# 本地开发 / 测试环境：完整运行依赖 + 测试与静态检查工具
+-r requirements.txt
+pytest>=8.0.0
+pytest-cov>=5.0.0
+ruff>=0.6.0

@@ -1,0 +1,8 @@
+requests>=2.31.0
+pandas>=2.0.0
+kafka-python>=2.0.2
+clickhouse-connect>=0.7.0
+pyhive[hive]>=0.7.0
+thrift>=0.16.0
+pyecharts>=2.0.0
+duckdb>=0.10.0
